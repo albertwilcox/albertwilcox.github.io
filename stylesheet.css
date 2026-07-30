@@ -63,14 +63,70 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
+:root {
+  --bg: #ffffff;
+  --text: #1a1a1a;
+  --link: #1772d0;
+  --link-hover: #f09228;
+  --bibtex-bg: #f7f7f7;
+  --bibtex-border: #e2e2e2;
+  --highlight: #ffffd0;
+  --btn-bg: #f0f0f0;
+  --btn-border: #d0d0d0;
+}
+
+[data-theme="dark"] {
+  --bg: #15191e;
+  --text: #d6dbe1;
+  --link: #6cb2f5;
+  --link-hover: #ffb454;
+  --bibtex-bg: #1e242b;
+  --bibtex-border: #2c333b;
+  --highlight: #4a4526;
+  --btn-bg: #262c33;
+  --btn-border: #39414a;
+}
+
+html {
+  background-color: var(--bg);
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  transition: background-color .2s ease, color .2s ease;
+}
+
+#theme-toggle {
+  position: fixed;
+  top: 14px;
+  right: 14px;
+  z-index: 1000;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--btn-border);
+  background: var(--btn-bg);
+  color: var(--text);
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+  transition: background .2s ease, border-color .2s ease;
+}
+
+#theme-toggle:hover {
+  border-color: var(--link);
+}
+
 a {
-  color: #1772d0;
+  color: var(--link);
   text-decoration: none;
 }
 
 a:focus,
 a:hover {
-  color: #f09228;
+  color: var(--link-hover);
   text-decoration: none;
 }
 
@@ -127,5 +183,73 @@ name {
 }
 
 span.highlight {
-  background-color: #ffffd0;
+  background-color: var(--highlight);
+}
+
+/* Inline expandable BibTeX widget */
+details.bibtex {
+  display: inline;
+}
+
+details.bibtex > summary {
+  display: inline;
+  cursor: pointer;
+  color: var(--link);
+  list-style: none;
+}
+
+details.bibtex > summary::-webkit-details-marker {
+  display: none;
+}
+
+details.bibtex > summary:hover,
+details.bibtex[open] > summary {
+  color: var(--link-hover);
+}
+
+details.bibtex pre {
+  white-space: pre-wrap;
+  word-break: break-word;
+  text-align: left;
+  background: var(--bibtex-bg);
+  border: 1px solid var(--bibtex-border);
+  color: var(--text);
+  border-radius: 5px;
+  padding: 10px 12px;
+  margin: 8px 0 0 0;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+/* Mobile responsiveness: stack table columns on narrow screens */
+@media screen and (max-width: 700px) {
+  body > table,
+  body table table {
+    width: 100% !important;
+  }
+
+  tr {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  td {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box;
+    padding: 12px !important;
+  }
+
+  td img {
+    display: block;
+    width: auto !important;
+    max-width: 60% !important;
+    margin: 0 auto 12px auto;
+  }
+
+  name {
+    font-size: 26px;
+  }
 }

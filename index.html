@@ -5,14 +5,51 @@
   
   <meta name="author" content="Albert Wilcox">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  
+  <meta name="description" content="Albert Wilcox is a PhD student at Georgia Tech studying machine learning and robotics, advised by Professor Animesh Garg. His research focuses on deploying learned robot policies in new settings.">
+
+  <!-- Open Graph / link preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://albertwilcox.github.io/">
+  <meta property="og:title" content="Albert Wilcox">
+  <meta property="og:description" content="PhD student at Georgia Tech studying machine learning and robotics. Research on deploying learned robot policies in new settings.">
+  <meta property="og:image" content="https://albertwilcox.github.io/images/albert.jpg">
+
+  <!-- Twitter card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Albert Wilcox">
+  <meta name="twitter:description" content="PhD student at Georgia Tech studying machine learning and robotics. Research on deploying learned robot policies in new settings.">
+  <meta name="twitter:image" content="https://albertwilcox.github.io/images/albert.jpg">
+
   <link rel="stylesheet" type="text/css" href="stylesheet.css">
   <link rel="icon" type="image/png" href="images/seal_gt.png">
+
+  <script>
+    // Set theme before paint to avoid a flash of the wrong theme
+    (function () {
+      try {
+        var stored = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.setAttribute('data-theme', stored || (prefersDark ? 'dark' : 'light'));
+      } catch (e) {}
+    })();
+  </script>
 </head>
 
-<base target="_blank">
-
 <body>
+  <button id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode" onclick="toggleTheme()">🌙</button>
+  <script>
+    function applyThemeIcon() {
+      var btn = document.getElementById('theme-toggle');
+      if (btn) btn.textContent = document.documentElement.getAttribute('data-theme') === 'dark' ? '☀️' : '🌙';
+    }
+    function toggleTheme() {
+      var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('theme', next); } catch (e) {}
+      applyThemeIcon();
+    }
+    applyThemeIcon();
+  </script>
   <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
     <tr style="padding:0px">
       <td style="padding:0px">
@@ -24,6 +61,9 @@
               </p>
               <p>I am a PhD student in the <a href="https://www.gatech.edu/">Georgia Tech</a> <a href="https://ic.gatech.edu/">
                 School of Interactive Computing</a> studying machine learning and robotics. I am advised by <a href="https://animesh.garg.tech/">Professor Animesh Garg</a>.
+                I'm also currently interning with the <a href="https://www.microsoft.com/en-us/research/lab/spatial-ai-zurich/">Microsoft Spatial AI Lab</a> and 
+                <a href="https://cvg.ethz.ch/">Computer Vision and Geometry Group</a> at ETH Zurich, advised by <a href="https://www.oiermees.com/">Oier Mees</a> 
+                and <a href="https://people.inf.ethz.ch/marc.pollefeys/">Professor Marc Pollefeys</a>.
               </p>
 
               <p>Previously I did my BA and MS at <a href="https://bair.berkeley.edu/">BAIR</a> 
@@ -46,7 +86,7 @@
               </p>
             </td>
             <td style="padding:2.5%;width:40%;max-width:40%">
-              <a href="images/albert2.jpg"><img style="width:100%;max-width:100%" alt="profile photo" src="images/albert2.jpg" class="hoverZoomLink"></a>
+              <a href="images/albert.jpg"><img style="width:100%;max-width:100%" alt="profile photo" src="images/albert.jpg" class="hoverZoomLink"></a>
             </td>
           </tr>
         </tbody></table>
@@ -57,8 +97,16 @@
               <p>
                 I'm interested in methods for deploying learned robot policies in new settings. This may mean quickly adapting 
                 to a new embodiment, generalizing to an unseen scene, or reasoning through an unknown task.
+              </p>
+                
+              <p>
                 Specifically, I'm looking into imitation learning from 3D scene representations, large multimodal models (VLAs),
-                VLA reasoning, and scaling with simulated data.
+                VLA reasoning, and scaling with simulated data. Lately I'm particularly interested in using large-scale synthetic data
+                to improve spatial understanding.
+              </p>
+                
+              <p>
+                Always happy to chat about research, so feel free to reach out!
               </p>
             </td>
           </tr>
@@ -67,7 +115,63 @@
 
           <tr></tr>
             <td style="padding:20px;width:25%;vertical-align:middle">
-              <img style="width:105%;max-width:105%" src="images/adapt3r.png">
+              <img style="width:105%;max-width:105%" src="images/mesa.png" alt="MESA benchmark figure">
+            </td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
+              <a href="https://www.pair.toronto.edu/MESA/">
+                <papertitle>MESA: An Evaluation Framework for Compositional, Semantic, and Spatial Generalization in Robotics</papertitle>
+              </a>
+              <br>
+              <b>Albert Wilcox</b>, Frank Chang, Aishani Chakraborty, Nhi Nguyen, Jeremy A. Collins, Vaibhav Saxena, Benjamin Joffe, Siddharth Karamcheti, Animesh Garg.
+              <br>
+              <em style="font-style:normal"><i>Preprint, 2026.</i></em>
+              <br>
+              <a href="https://www.pair.toronto.edu/MESA/">Website</a> /
+              <details class="bibtex"><summary>Bibtex</summary><pre>@article{mesa2026,
+    title={MESA: An Evaluation Framework for Compositional, Semantic, and Spatial Generalization in Robotics},
+    author={Albert Wilcox and Frank Chang and Aishani Chakraborty and Nhi Nguyen and Jeremy A. Collins and Vaibhav Saxena and Benjamin Joffe and Siddharth Karamcheti and Animesh Garg},
+    journal={arXiv preprint},
+    year={2026}
+}</pre></details>
+              <br>
+              <p></p>
+              <p>A dynamic evaluation framework for precise, reproducible measurement of language-conditioned policy generalization, isolating in-distribution performance and four axes of generalization: spatial configuration, object instance, object category, and subtask composition.</p>
+            </td>
+          </tr>
+
+          <tr></tr>
+            <td style="padding:20px;width:25%;vertical-align:middle">
+              <img style="width:105%;max-width:105%" src="images/amplify.png" alt="AMPLIFY method figure">
+            </td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
+              <a href="https://amplify-robotics.github.io/">
+                <papertitle>AMPLIFY: Actionless Motion Priors for Robot Learning from Videos</papertitle>
+              </a>
+              <br>
+              Jeremy A. Collins*, Loránd Cheng*, Kunal Aneja, <b>Albert Wilcox</b>, Benjamin Joffe, Animesh Garg.
+              <br>
+              <em style="font-style:normal"><i>International Conference on Robotics and Automation (ICRA), 2026.</i></em>
+              <br>
+              <a href="https://arxiv.org/abs/2506.14198">PDF</a> / 
+              <a href="https://amplify-robotics.github.io/">Website</a> / 
+              <a href="https://github.com/pairlab/AMPLIFY">Code</a> /
+              <details class="bibtex"><summary>Bibtex</summary><pre>@misc{collins2025amplify,
+    title={AMPLIFY: Actionless Motion Priors for Robot Learning from Videos},
+    author={Jeremy A. Collins and Loránd Cheng and Kunal Aneja and Albert Wilcox and Benjamin Joffe and Animesh Garg},
+    year={2025},
+    eprint={2506.14198},
+    archivePrefix={arXiv},
+    primaryClass={cs.RO},
+    url={https://arxiv.org/abs/2506.14198}}</pre></details>
+              <br>
+              <p></p>
+              <p>A framework that leverages large-scale action-free video data by encoding visual dynamics into compact, discrete motion tokens from keypoint trajectories, decoupling learning what motion defines a task from how robots execute it.</p>
+            </td>
+          </tr>
+
+          <tr></tr>
+            <td style="padding:20px;width:25%;vertical-align:middle">
+              <img style="width:105%;max-width:105%" src="images/adapt3r.png" alt="Adapt3R method figure">
             </td>
             <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://pairlab.github.io/Adapt3R">
@@ -79,7 +183,15 @@
               <em style="font-style:normal"><i>Conference on Robot Learning (CoRL), 2025.</i></em>
               <br>
               <a href="https://arxiv.org/abs/2503.04877">PDF</a> / 
-              <a href="https://pairlab.github.io/Adapt3R">Website</a>
+              <a href="https://pairlab.github.io/Adapt3R">Website</a> /
+              <details class="bibtex"><summary>Bibtex</summary><pre>@misc{wilcox2025adapt3r,
+    title={Adapt3R: Adaptive 3D Scene Representation for Domain Transfer in Imitation Learning},
+    author={Albert Wilcox and Mohamed Ghanem and Masoud Moghani and Pierre Barroso and Benjamin Joffe and Animesh Garg},
+    year={2025},
+    eprint={2503.04877},
+    archivePrefix={arXiv},
+    primaryClass={cs.CV},
+    url={https://arxiv.org/abs/2503.04877}}</pre></details>
               <br>
               <p></p>
               <p>An imitation learning algorithm utilizing 3D scene representations to enable zero-shot transfer to novel embodiments and camera poses.</p>
@@ -88,7 +200,7 @@
 
           <tr></tr>
             <td style="padding:20px;width:25%;vertical-align:middle">
-              <img style="width:105%;max-width:105%" src="images/quest.png">
+              <img style="width:105%;max-width:105%" src="images/quest.png" alt="QueST method figure">
             </td>
             <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://arxiv.org/abs/2407.15840">
@@ -100,7 +212,15 @@
               <em style="font-style:normal"><i>Conference on Neural Information Processing Systems (NeurIPS), 2024.</i></em>
               <br>
               <a href="https://arxiv.org/abs/2407.15840">PDF</a> / 
-              <a href="https://quest-model.github.io/">Website</a>
+              <a href="https://quest-model.github.io/">Website</a> /
+              <details class="bibtex"><summary>Bibtex</summary><pre>@misc{mete2024questselfsupervisedskillabstractions,
+    title={QueST: Self-Supervised Skill Abstractions for Learning Continuous Control},
+    author={Atharva Mete and Haotian Xue and Albert Wilcox and Yongxin Chen and Animesh Garg},
+    year={2024},
+    eprint={2407.15840},
+    archivePrefix={arXiv},
+    primaryClass={cs.RO},
+    url={https://arxiv.org/abs/2407.15840}}</pre></details>
               <br>
               <p></p>
               <p>A novel multitask and fewshot behavior cloning algorithm which first learns to tokenize continuous robot action sequences before using an autoregressive transformer to learn a policy in the token space.</p>
@@ -109,7 +229,7 @@
 
           <tr>
             <td style="padding:20px;width:25%;vertical-align:middle">
-              <img style="width:105%;max-width:105%" src="images/tacvis.png">
+              <img style="width:105%;max-width:105%" src="images/tacvis.png" alt="Visuo-tactile pretraining figure">
             </td>
             <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://arxiv.org/abs/2209.13042">
@@ -121,7 +241,15 @@
               <em style="font-style:normal"><i>Robotics Science and Systems (RSS), 2023.</i></em>
               <br>
               <a href="https://arxiv.org/abs/2209.13042">PDF</a> / 
-              <a href="https://sites.google.com/berkeley.edu/ssvtp">Website</a>
+              <a href="https://sites.google.com/berkeley.edu/ssvtp">Website</a> /
+              <details class="bibtex"><summary>Bibtex</summary><pre>@misc{kerr2023selfsupervisedvisuotactilepretraininglocate,
+    title={Self-Supervised Visuo-Tactile Pretraining to Locate and Follow Garment Features},
+    author={Justin Kerr and Huang Huang and Albert Wilcox and Ryan Hoque and Jeffrey Ichnowski and Roberto Calandra and Ken Goldberg},
+    year={2023},
+    eprint={2209.13042},
+    archivePrefix={arXiv},
+    primaryClass={cs.RO},
+    url={https://arxiv.org/abs/2209.13042}}</pre></details>
               <br>
               <p></p>
               <p>Learning a shared latent space between visual and tactile observations which is useful for a variety of downstream tasks.</p>
@@ -130,7 +258,7 @@
 
           <tr>
             <td style="padding:20px;width:25%;vertical-align:middle">
-              <img style="width:105%;max-width:105%" src="images/mcac.png">
+              <img style="width:105%;max-width:105%" src="images/mcac.png" alt="Monte Carlo Augmented Actor-Critic figure">
             </td>
             <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://arxiv.org/abs/2210.07432">
@@ -143,7 +271,14 @@
               <br>
               <a href="https://arxiv.org/abs/2210.07432">PDF</a> /
               <a href="https://sites.google.com/view/mcac-rl">Website</a> /
-              <a href="data/mcac-bib.txt">Bibtex</a>
+              <details class="bibtex"><summary>Bibtex</summary><pre>@inproceedings{wilcox2022monte,
+    title={Monte Carlo Augmented Actor-Critic for Sparse Reward Deep Reinforcement Learning from Suboptimal Demonstrations},
+    author={Albert Wilcox and Ashwin Balakrishna and Jules Dedieu and Wyame Benslimane and Daniel S. Brown and Ken Goldberg},
+    booktitle={Advances in Neural Information Processing Systems},
+    editor={Alice H. Oh and Alekh Agarwal and Danielle Belgrave and Kyunghyun Cho},
+    year={2022},
+    url={https://openreview.net/forum?id=FLzTj4ia8BN}
+}</pre></details>
               <br>
               <p></p>
               <p>An easy-to-implement change that can be made to any off-policy actor critic algorithm to speed up and stabilize sparse reward deep reinforcement learning from demonstrations.</p>
@@ -152,7 +287,7 @@
 
           <tr>
             <td style="padding:20px;width:25%;vertical-align:middle">
-              <img style="width:105%;max-width:105%" src="images/houston.png">
+              <img style="width:105%;max-width:105%" src="images/houston.png" alt="Surgical needle handover figure">
             </td>
             <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://sites.google.com/berkeley.edu/autolab-houston">
@@ -165,7 +300,14 @@
               <br>
               <a href="https://arxiv.org/abs/2112.04071">PDF</a> /
               <a href="https://sites.google.com/berkeley.edu/autolab-houston">Website</a> /
-              <a href="data/houston-bib.txt">Bibtex</a>
+              <details class="bibtex"><summary>Bibtex</summary><pre>@inproceedings{9812393,
+    author={Wilcox, Albert and Kerr, Justin and Thananjeyan, Brijen and Ichnowski, Jeffrey and Hwang, Minho and Paradis, Samuel and Fer, Danyal and Goldberg, Ken},
+    booktitle={2022 International Conference on Robotics and Automation (ICRA)},
+    title={Learning to Localize, Grasp, and Hand Over Unmodified Surgical Needles},
+    year={2022},
+    pages={9637-9643},
+    doi={10.1109/ICRA46639.2022.9812393}
+}</pre></details>
               <br>
               <p></p>
               <p>An algorithm combining active sensing, perception and imitation learning to reliably hand unmodified surgical needles from one arm to the other on a daVinci Research Kit surgical robot.</p>
@@ -174,7 +316,7 @@
 
           <tr>
             <td style="padding:20px;width:25%;vertical-align:middle">
-              <img style="width:105%;max-width:105%" src="images/ls3.png">
+              <img style="width:105%;max-width:105%" src="images/ls3.png" alt="Latent Space Safe Sets figure">
             </td>
             <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://openreview.net/forum?id=kgoWLlA33-U">
@@ -187,7 +329,13 @@
               <br>
               <a href="https://arxiv.org/pdf/2107.04775.pdf">PDF</a> /
               <a href="https://sites.google.com/view/latentspacesafesets">Website</a> /
-              <a href="data/ls3-bib.txt">Bibtex</a>
+              <details class="bibtex"><summary>Bibtex</summary><pre>@inproceedings{LS3,
+    title={LS3: Latent Space Safe Sets for Long-Horizon Visuomotor Control of Sparse Reward Iterative Tasks},
+    author={Wilcox*, Albert and Balakrishna*, Ashwin and Thananjeyan, Brijen and Gonzalez, Joseph E. and Goldberg, Ken},
+    booktitle={Conference on Robot Learning (CoRL)},
+    year={2021},
+    organization={PMLR}
+}</pre></details>
               <br>
               <p></p>
               <p>Safe and efficient RL from image observations by leveraging suboptimal demonstrations to structure exploration and examples of constraint violations to satisfy user-specified constraints.</p>
@@ -196,7 +344,7 @@
 
           <tr>
             <td style="padding:20px;width:25%;vertical-align:middle">
-              <img style="width:105%;max-width:105%" src="images/thriftydagger.png">
+              <img style="width:105%;max-width:105%" src="images/thriftydagger.png" alt="ThriftyDAgger figure">
             </td>
             <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://openreview.net/forum?id=KKBfrCzCVOn">
@@ -209,7 +357,13 @@
               <br>
               <a href="https://openreview.net/forum?id=KKBfrCzCVOn">PDF</a> /
               <a href="https://sites.google.com/view/thrifty-dagger/home">Website</a> /
-              <a href="data/thriftydagger-bib.txt">Bibtex</a>
+              <details class="bibtex"><summary>Bibtex</summary><pre>@inproceedings{thrifty,
+    title={ThriftyDAgger: Budget-Aware Novelty and Risk Gating for Interactive Imitation Learning},
+    author={Hoque, Ryan and Balakrishna, Ashwin and Novoseller, Ellen and Brown, Daniel S. and Wilcox, Albert and Goldberg, Ken},
+    booktitle={Conference on Robot Learning (CoRL)},
+    year={2021},
+    organization={PMLR}
+}</pre></details>
               <br>
               <p></p>
               <p>An interactive imitation learning algorithm that reasons about both state novelty and risk to actively query for human interventions. The algorithm balances supervisor burden and task performance more successfully than prior robot-gated algorithms and is competitive with an oracle human-gated baseline.</p>
@@ -218,7 +372,7 @@
 
           <tr>
             <td style="padding:20px;width:25%;vertical-align:middle">
-              <img style="width:105%;max-width:105%" src="images/trajectory-dyn.png">
+              <img style="width:105%;max-width:105%" src="images/trajectory-dyn.png" alt="Long-term dynamics model figure">
             </td>
             <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://arxiv.org/abs/2012.09156">
@@ -231,56 +385,18 @@
               <br>
               <a href="https://arxiv.org/abs/2012.09156">PDF</a> /
               <a href="https://www.natolambert.com/papers/2020-long-term-dynamics">Website</a> /
-              <a href="data/trajectory-bib.txt">Bibtex</a>
+              <details class="bibtex"><summary>Bibtex</summary><pre>@article{lambert2020learning,
+    title={Learning Accurate Long-term Dynamics for Model-based Reinforcement Learning},
+    author={Lambert, Nathan O and Wilcox, Albert and Zhang, Howard and Pister, Kristofer SJ and Calandra, Roberto},
+    journal={arXiv preprint arXiv:2012.09156},
+    year={2020}
+}</pre></details>
               <br>
               <p></p>
               <p>Reframing the model-based RL framework with long-term rather than single step state predictions using continuous "trajectory-based" models.</p>
             </td>
           </tr>
 
-
-
-<!--          <tr onmouseout="ibrnet_stop()" onmouseover="ibrnet_start()">-->
-<!--            <td style="padding:20px;width:25%;vertical-align:middle">-->
-<!--              <div class="one">-->
-
-<!--                <img src='images/ibrnet_before.jpg' width="160">-->
-<!--              </div>-->
-<!--              <script type="text/javascript">-->
-<!--                function ibrnet_start() {-->
-<!--                  document.getElementById('ibrnet_image').style.opacity = "1";-->
-<!--                }-->
-
-<!--                function ibrnet_stop() {-->
-<!--                  document.getElementById('ibrnet_image').style.opacity = "0";-->
-<!--                }-->
-<!--                ibrnet_stop()-->
-<!--              </script>-->
-<!--            </td>-->
-<!--            <td style="padding:20px;width:75%;vertical-align:middle">-->
-<!--              <a href="https://ibrnet.github.io/">-->
-<!--                <papertitle>IBRNet: Learning Multi-View Image-Based Rendering</papertitle>-->
-<!--              </a>-->
-<!--              <br>-->
-<!--              <a href="https://www.cs.cornell.edu/~qqw/">Qianqian Wang</a>,-->
-<!--              <a href="https://www.linkedin.com/in/zhicheng-wang-96116897/">Zhicheng Wang</a>,-->
-<!--              <a href="https://www.kylegenova.com/">Kyle Genova</a>,-->
-<!--              <a href="https://people.eecs.berkeley.edu/~pratul/">Pratul Srinivasan</a>,-->
-<!--              <a href="https://scholar.google.com/citations?user=Rh9T3EcAAAAJ&hl=en">Howard Zhou</a>, <br>-->
-<!--              <strong>Jonathan T. Barron</strong>, -->
-<!--              <a href="http://www.ricardomartinbrualla.com/">Ricardo Martin-Brualla</a>,-->
-<!--              <a href="https://www.cs.cornell.edu/~snavely/">Noah Snavely</a>, -->
-<!--              <a href="https://www.cs.princeton.edu/~funk/">Thomas Funkhouser</a>-->
-<!--              <br>-->
-<!--              <em>CVPR</em>, 2021-->
-<!--              <br>-->
-<!--              <a href="https://ibrnet.github.io/">project page</a> /-->
-<!--              <a href="https://arxiv.org/abs/2102.13090">arXiv</a>-->
-<!--              <p></p>-->
-<!--              <p>By learning how to pay attention to input images at render time, -->
-<!--                  we can amortize inference for view synthesis and reduce error rates by 15%.</p>-->
-<!--            </td>-->
-<!--          </tr>-->
 
 <!------------------------------------------------------------------------------------------------->
 <!--                              -->
