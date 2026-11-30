@@ -145,20 +145,26 @@ strong {
   font-size: 14px;
 }
 
-heading {
+h2 {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
   font-size: 22px;
+  font-weight: 400;
+  margin: 0;
 }
 
-papertitle {
+h3 {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
   font-size: 14px;
-  font-weight: 700
+  font-weight: 700;
+  display: inline;
+  margin: 0;
 }
 
-name {
+h1 {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
   font-size: 32px;
+  font-weight: 400;
+  margin: 14px 0;
 }
 
 .one {
@@ -184,6 +190,30 @@ name {
 
 span.highlight {
   background-color: var(--highlight);
+}
+
+.representative-paper > td {
+  background: var(--bibtex-bg);
+  border-top: 1px solid var(--link);
+  border-bottom: 1px solid var(--link);
+}
+
+.representative-paper > td:first-child {
+  border-left: 1px solid var(--link);
+  border-radius: 6px 0 0 6px;
+}
+
+.representative-paper > td:last-child {
+  border-right: 1px solid var(--link);
+  border-radius: 0 6px 6px 0;
+}
+
+.representative-label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--link);
+  font-size: 12px;
+  font-weight: 700;
 }
 
 /* Inline expandable BibTeX widget */
@@ -222,6 +252,101 @@ details.bibtex pre {
   line-height: 1.4;
 }
 
+.copy-bibtex {
+  margin: 8px 0;
+  padding: 6px 10px;
+  background: var(--btn-bg);
+  border: 1px solid var(--btn-border);
+  border-radius: 4px;
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.copy-bibtex:hover {
+  border-color: var(--link);
+}
+
+.copy-bibtex:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
+}
+
+.copy-status {
+  margin-left: 8px;
+  font-size: 12px;
+}
+
+.paper-image-preview {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+}
+
+.paper-image-preview:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 4px;
+}
+
+html:has(#image-preview[open]) {
+  overflow: hidden;
+}
+
+#image-preview {
+  box-sizing: border-box;
+  width: min(1100px, calc(100% - 32px));
+  max-width: calc(100% - 32px);
+  max-height: calc(100dvh - 32px);
+  padding: 20px;
+  border: 1px solid var(--btn-border);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text);
+}
+
+#image-preview::backdrop {
+  background: rgb(0 0 0 / 70%);
+}
+
+#image-preview form {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 12px;
+}
+
+#image-preview-title {
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+
+#image-preview-image {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 70dvh;
+  margin: auto;
+  object-fit: contain;
+  background: #ffffff;
+}
+
+.preview-close {
+  padding: 8px 12px;
+  border: 1px solid var(--btn-border);
+  border-radius: 4px;
+  background: var(--btn-bg);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.preview-close:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
+}
+
 /* Mobile responsiveness: stack table columns on narrow screens */
 @media screen and (max-width: 700px) {
   body > table,
@@ -249,7 +374,19 @@ details.bibtex pre {
     margin: 0 auto 12px auto;
   }
 
-  name {
+  h1 {
     font-size: 26px;
+  }
+
+  .representative-paper > td:first-child {
+    border-right: 1px solid var(--link);
+    border-bottom: 0;
+    border-radius: 6px 6px 0 0;
+  }
+
+  .representative-paper > td:last-child {
+    border-left: 1px solid var(--link);
+    border-top: 0;
+    border-radius: 0 0 6px 6px;
   }
 }

@@ -56,9 +56,7 @@
         <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
           <tr style="padding:0px">
             <td style="padding:2.5%;width:63%;vertical-align:middle">
-              <p style="text-align:center">
-                <name>Albert Wilcox</name>
-              </p>
+              <h1 style="text-align:center">Albert Wilcox</h1>
               <p>I am a PhD student in the <a href="https://www.gatech.edu/">Georgia Tech</a> <a href="https://ic.gatech.edu/">
                 School of Interactive Computing</a> studying machine learning and robotics with <a href="https://animesh.garg.tech/">Professor Animesh Garg</a>.
                 I'm also currently interning with the <a href="https://cvg.ethz.ch/">Computer Vision and Geometry Group</a> at ETH Zurich, 
@@ -78,7 +76,7 @@
               </p>
               <p style="text-align:center">
                 <a href="mailto:albertwilcox@gatech.edu">Email</a> &nbsp/&nbsp
-                <a href="data/albert-wilcox-resume.pdf">Resume</a> &nbsp/&nbsp
+                <a href="data/cv-albert-wilcox.pdf">CV</a> &nbsp/&nbsp
                 <a href="https://scholar.google.com/citations?user=bj628LsAAAAJ&hl=en">Google Scholar</a> &nbsp/&nbsp
                 <a href="https://twitter.com/albertwilcoxiii">Twitter</a> &nbsp/&nbsp
                 <a href="https://github.com/albertwilcox">Github</a> &nbsp/&nbsp
@@ -93,7 +91,7 @@
         <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
             <tr>
             <td style="padding:20px;width:100%;vertical-align:middle">
-              <heading>Research</heading>
+              <h2>Research</h2>
               <p>
                 I'm interested in methods for deploying learned robot policies in new settings. This may mean quickly adapting 
                 to a new embodiment, generalizing to an unseen scene, or reasoning through an unknown task.
@@ -113,25 +111,48 @@
         </tbody></table>
         <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
 
-          <tr></tr>
+          <tr class="representative-paper">
+            <td style="padding:20px;width:25%;vertical-align:middle">
+              <a href="images/knowing-where-to-go.png"><img style="width:105%;max-width:105%" src="images/knowing-where-to-go-thumb.png" data-preview-src="images/knowing-where-to-go.png" alt="Robot navigation in an unseen home without and with spatial guidance"></a>
+            </td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
+              <span class="representative-label">Representative Paper</span>
+              <a href="https://know-where-to-go.github.io/">
+                <h3>Knowing Where to Go: Generalizing Mobile Manipulation to Unseen Environments from a Single Video</h3>
+              </a>
+              <br>
+              <b>Albert Wilcox</b>, Isar Meijer, Carl Brander, Animesh Garg, Marc Pollefeys, Oier Mees.
+              <br>
+              <em style="font-style:normal"><i>Preprint, 2026.</i></em>
+              <br>
+              <a href="data/knowing-where-to-go.pdf">PDF</a> /
+              <a href="https://know-where-to-go.github.io/">Website</a>
+              <br>
+              <p></p>
+              <p>A hierarchical policy that uses a single video tour to provide spatially grounded guidance for mobile manipulation in unseen multi-room environments, more than doubling its flat-VLA counterpart's placement rate in the hardest setting.</p>
+            </td>
+          </tr>
+
+          <tr>
             <td style="padding:20px;width:25%;vertical-align:middle">
               <img style="width:105%;max-width:105%" src="images/mesa.png" alt="MESA benchmark figure">
             </td>
             <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://www.pair.toronto.edu/MESA/">
-                <papertitle>MESA: An Evaluation Framework for Compositional, Semantic, and Spatial Generalization in Robotics</papertitle>
+                <h3>MESA: An Evaluation Framework for Compositional, Semantic, and Spatial Generalization in Robotics</h3>
               </a>
               <br>
-              <b>Albert Wilcox</b>, Frank Chang, Aishani Chakraborty, Nhi Nguyen, Jeremy A. Collins, Vaibhav Saxena, Benjamin Joffe, Siddharth Karamcheti, Animesh Garg.
+              <b>Albert Wilcox*</b>, Frank Chang*, Nhi Nguyen, Aishani Chakraborty, Jeremy A. Collins, Vaibhav Saxena, Benjamin Joffe, Siddharth Karamcheti, Animesh Garg.
               <br>
               <em style="font-style:normal"><i>Conference on Robot Learning (CoRL), 2026.</i></em>
               <br>
               <a href="https://www.pair.toronto.edu/MESA/">Website</a> /
-              <details class="bibtex"><summary>Bibtex</summary><pre>@article{mesa2026,
-    title={MESA: An Evaluation Framework for Compositional, Semantic, and Spatial Generalization in Robotics},
-    author={Albert Wilcox and Frank Chang and Aishani Chakraborty and Nhi Nguyen and Jeremy A. Collins and Vaibhav Saxena and Benjamin Joffe and Siddharth Karamcheti and Animesh Garg},
-    journal={arXiv preprint},
-    year={2026}
+              <details class="bibtex"><summary>Bibtex</summary><pre>@inproceedings{wilcox2026mesa,
+    author={Albert Wilcox and Frank Chang and Nhi Nguyen and Aishani Chakraborty and Jeremy A. Collins and Vaibhav Saxena and Benjamin Joffe and Siddharth Karamcheti and Animesh Garg},
+    title={{MESA}: An Evaluation Framework for Compositional, Semantic, and Spatial Generalization in Robotics},
+    booktitle={10th Annual Conference on Robot Learning},
+    year={2026},
+    url={https://openreview.net/forum?id=Br2rXixvyN}
 }</pre></details>
               <br>
               <p></p>
@@ -139,13 +160,13 @@
             </td>
           </tr>
 
-          <tr></tr>
+          <tr>
             <td style="padding:20px;width:25%;vertical-align:middle">
               <img style="width:105%;max-width:105%" src="images/amplify.png" alt="AMPLIFY method figure">
             </td>
             <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://amplify-robotics.github.io/">
-                <papertitle>AMPLIFY: Actionless Motion Priors for Robot Learning from Videos</papertitle>
+                <h3>AMPLIFY: Actionless Motion Priors for Robot Learning from Videos</h3>
               </a>
               <br>
               Jeremy A. Collins*, Loránd Cheng*, Kunal Aneja, <b>Albert Wilcox</b>, Benjamin Joffe, Animesh Garg.
@@ -155,27 +176,31 @@
               <a href="https://arxiv.org/abs/2506.14198">PDF</a> / 
               <a href="https://amplify-robotics.github.io/">Website</a> / 
               <a href="https://github.com/pairlab/AMPLIFY">Code</a> /
-              <details class="bibtex"><summary>Bibtex</summary><pre>@misc{collins2025amplify,
-    title={AMPLIFY: Actionless Motion Priors for Robot Learning from Videos},
-    author={Jeremy A. Collins and Loránd Cheng and Kunal Aneja and Albert Wilcox and Benjamin Joffe and Animesh Garg},
-    year={2025},
-    eprint={2506.14198},
-    archivePrefix={arXiv},
-    primaryClass={cs.RO},
-    url={https://arxiv.org/abs/2506.14198}}</pre></details>
+                <details class="bibtex"><summary>Bibtex</summary><pre>@inproceedings{Collins_2026,
+          title={Amplify: Actionless Motion Priors for Robot Learning from Videos},
+          url={https://doi.org/10.1109/icra57385.2026.11696671},
+          DOI={10.1109/icra57385.2026.11696671},
+          booktitle={2026 IEEE International Conference on Robotics and Automation (ICRA)},
+          publisher={IEEE},
+          author={Collins, Jeremy A. and Cheng, Loránd and Aneja, Kunal and Wilcox, Albert and Joffe, Benjamin and Garg, Animesh},
+          year={2026},
+          month=June,
+          pages={6232--6239}
+        }</pre></details>
               <br>
               <p></p>
               <p>A framework that leverages large-scale action-free video data by encoding visual dynamics into compact, discrete motion tokens from keypoint trajectories, decoupling learning what motion defines a task from how robots execute it.</p>
             </td>
           </tr>
 
-          <tr></tr>
+          <tr class="representative-paper">
             <td style="padding:20px;width:25%;vertical-align:middle">
               <img style="width:105%;max-width:105%" src="images/adapt3r.png" alt="Adapt3R method figure">
             </td>
             <td style="padding:20px;width:75%;vertical-align:middle">
-              <a href="https://pairlab.github.io/Adapt3R">
-                <papertitle>Adapt3R: Adaptive 3D Scene Representation for Domain Transfer in Imitation Learning</papertitle>
+              <span class="representative-label">Representative Paper</span>
+              <a href="https://adapt3r-robot.github.io/">
+                <h3>Adapt3R: Adaptive 3D Scene Representation for Domain Transfer in Imitation Learning</h3>
               </a>
               <br>
               <b>Albert Wilcox</b>, Mohamed Ghanem, Masoud Moghani, Pierre Barroso, Benjamin Joffe, Animesh Garg.
@@ -183,28 +208,33 @@
               <em style="font-style:normal"><i>Conference on Robot Learning (CoRL), 2025.</i></em>
               <br>
               <a href="https://arxiv.org/abs/2503.04877">PDF</a> / 
-              <a href="https://pairlab.github.io/Adapt3R">Website</a> /
-              <details class="bibtex"><summary>Bibtex</summary><pre>@misc{wilcox2025adapt3r,
+                <a href="https://adapt3r-robot.github.io/">Website</a> /
+                <details class="bibtex"><summary>Bibtex</summary><pre>@InProceedings{pmlr-v305-wilcox25a,
     title={Adapt3R: Adaptive 3D Scene Representation for Domain Transfer in Imitation Learning},
-    author={Albert Wilcox and Mohamed Ghanem and Masoud Moghani and Pierre Barroso and Benjamin Joffe and Animesh Garg},
+          author={Wilcox, Albert and Ghanem, Mohamed and Moghani, Masoud and Barroso, Pierre and Joffe, Benjamin and Garg, Animesh},
+          booktitle={Proceedings of The 9th Conference on Robot Learning},
+          pages={1486--1514},
     year={2025},
-    eprint={2503.04877},
-    archivePrefix={arXiv},
-    primaryClass={cs.CV},
-    url={https://arxiv.org/abs/2503.04877}}</pre></details>
+          editor={Lim, Joseph and Song, Shuran and Park, Hae-Won},
+          volume={305},
+          series={Proceedings of Machine Learning Research},
+          month={27--30 Sep},
+          publisher={PMLR},
+          url={https://proceedings.mlr.press/v305/wilcox25a.html}
+        }</pre></details>
               <br>
               <p></p>
               <p>An imitation learning algorithm utilizing 3D scene representations to enable zero-shot transfer to novel embodiments and camera poses.</p>
             </td>
           </tr>
 
-          <tr></tr>
+          <tr>
             <td style="padding:20px;width:25%;vertical-align:middle">
               <img style="width:105%;max-width:105%" src="images/quest.png" alt="QueST method figure">
             </td>
             <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://arxiv.org/abs/2407.15840">
-                <papertitle>QueST: Self-Supervised Skill Abstractions for Learning Continuous Control</papertitle>
+                <h3>QueST: Self-Supervised Skill Abstractions for Learning Continuous Control</h3>
               </a>
               <br>
               Atharva Mete, Haotian Xue, <b>Albert Wilcox</b>, Yongxin Chen, Animesh Garg.
@@ -213,14 +243,18 @@
               <br>
               <a href="https://arxiv.org/abs/2407.15840">PDF</a> / 
               <a href="https://quest-model.github.io/">Website</a> /
-              <details class="bibtex"><summary>Bibtex</summary><pre>@misc{mete2024questselfsupervisedskillabstractions,
+                <details class="bibtex"><summary>Bibtex</summary><pre>@inproceedings{NEURIPS2024_076c3e48,
+          author={Mete, Atharva and Xue, Haotian and Wilcox, Albert and Chen, Yongxin and Garg, Animesh},
+          booktitle={Advances in Neural Information Processing Systems},
+          doi={10.52202/079017-0133},
+          editor={A. Globerson and L. Mackey and D. Belgrave and A. Fan and U. Paquet and J. Tomczak and C. Zhang},
+          pages={4062--4089},
+          publisher={Curran Associates, Inc.},
     title={QueST: Self-Supervised Skill Abstractions for Learning Continuous Control},
-    author={Atharva Mete and Haotian Xue and Albert Wilcox and Yongxin Chen and Animesh Garg},
-    year={2024},
-    eprint={2407.15840},
-    archivePrefix={arXiv},
-    primaryClass={cs.RO},
-    url={https://arxiv.org/abs/2407.15840}}</pre></details>
+          url={https://proceedings.neurips.cc/paper_files/paper/2024/file/076c3e48fa502c660902105965fdd9f6-Paper-Conference.pdf},
+          volume={37},
+          year={2024}
+        }</pre></details>
               <br>
               <p></p>
               <p>A novel multitask and fewshot behavior cloning algorithm which first learns to tokenize continuous robot action sequences before using an autoregressive transformer to learn a policy in the token space.</p>
@@ -233,7 +267,7 @@
             </td>
             <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://arxiv.org/abs/2209.13042">
-                <papertitle>Self-Supervised Visuo-Tactile Pretraining to Locate and Follow Garment Features</papertitle>
+                <h3>Self-Supervised Visuo-Tactile Pretraining to Locate and Follow Garment Features</h3>
               </a>
               <br>
               Justin Kerr, Huang Huang, <b>Albert Wilcox</b>, Ryan Hoque, Jeffrey Ichnowski, Roberto Calandra, and Ken Goldberg.
@@ -242,14 +276,15 @@
               <br>
               <a href="https://arxiv.org/abs/2209.13042">PDF</a> / 
               <a href="https://sites.google.com/berkeley.edu/ssvtp">Website</a> /
-              <details class="bibtex"><summary>Bibtex</summary><pre>@misc{kerr2023selfsupervisedvisuotactilepretraininglocate,
-    title={Self-Supervised Visuo-Tactile Pretraining to Locate and Follow Garment Features},
-    author={Justin Kerr and Huang Huang and Albert Wilcox and Ryan Hoque and Jeffrey Ichnowski and Roberto Calandra and Ken Goldberg},
-    year={2023},
-    eprint={2209.13042},
-    archivePrefix={arXiv},
-    primaryClass={cs.RO},
-    url={https://arxiv.org/abs/2209.13042}}</pre></details>
+                <details class="bibtex"><summary>Bibtex</summary><pre>@INPROCEEDINGS{Kerr-RSS-23,
+          AUTHOR={Justin Kerr AND Huang Huang AND Albert Wilcox AND Ryan I Hoque AND Jeffrey Ichnowski AND Roberto Calandra AND Ken Goldberg},
+          TITLE={{Self-Supervised Visuo-Tactile Pretraining to Locate and Follow Garment Features}},
+          BOOKTITLE={Proceedings of Robotics: Science and Systems},
+          YEAR={2023},
+          ADDRESS={Daegu, Republic of Korea},
+          MONTH={July},
+          DOI={10.15607/RSS.2023.XIX.018}
+        }</pre></details>
               <br>
               <p></p>
               <p>Learning a shared latent space between visual and tactile observations which is useful for a variety of downstream tasks.</p>
@@ -262,7 +297,7 @@
             </td>
             <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://arxiv.org/abs/2210.07432">
-                <papertitle>Monte Carlo Augmented Actor-Critic for Sparse Reward Deep Reinforcement Learning from Suboptimal Demonstrations</papertitle>
+                <h3>Monte Carlo Augmented Actor-Critic for Sparse Reward Deep Reinforcement Learning from Suboptimal Demonstrations</h3>
               </a>
               <br>
               <b>Albert Wilcox</b>, Ashwin Balakrishna, Daniel Brown, Jules Dedieu, Wyame Benslimane, Ken Goldberg
@@ -291,7 +326,7 @@
             </td>
             <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://sites.google.com/berkeley.edu/autolab-houston">
-                <papertitle>Learning to Localize, Grasp and Hand Over Unmodified Surgical Needles</papertitle>
+                <h3>Learning to Localize, Grasp and Hand Over Unmodified Surgical Needles</h3>
               </a>
               <br>
               <b>Albert Wilcox*</b>, Justin Kerr*, Brijen Thananjeyan, Jeff Ichnowski, Minho Hwang, Samuel Paradis, Danyal Fer, Ken Goldberg
@@ -300,6 +335,7 @@
               <br>
               <a href="https://arxiv.org/abs/2112.04071">PDF</a> /
               <a href="https://sites.google.com/berkeley.edu/autolab-houston">Website</a> /
+              <a href="https://doi.org/10.1109/ICRA46639.2022.9812393">Proceedings</a> /
               <details class="bibtex"><summary>Bibtex</summary><pre>@inproceedings{9812393,
     author={Wilcox, Albert and Kerr, Justin and Thananjeyan, Brijen and Ichnowski, Jeffrey and Hwang, Minho and Paradis, Samuel and Fer, Danyal and Goldberg, Ken},
     booktitle={2022 International Conference on Robotics and Automation (ICRA)},
@@ -320,7 +356,7 @@
             </td>
             <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://openreview.net/forum?id=kgoWLlA33-U">
-                <papertitle>LS3: Latent Space Safe Sets for Long-Horizon Visuomotor Control of Iterative Tasks</papertitle>
+                <h3>LS3: Latent Space Safe Sets for Long-Horizon Visuomotor Control of Sparse Reward Iterative Tasks</h3>
               </a>
               <br>
               <b>Albert Wilcox*</b>, Ashwin Balakrishna*, Brijen Thananjeyan, Joseph E. Gonzalez, Ken Goldberg
@@ -329,12 +365,18 @@
               <br>
               <a href="https://arxiv.org/pdf/2107.04775.pdf">PDF</a> /
               <a href="https://sites.google.com/view/latentspacesafesets">Website</a> /
-              <details class="bibtex"><summary>Bibtex</summary><pre>@inproceedings{LS3,
+              <details class="bibtex"><summary>Bibtex</summary><pre>@InProceedings{pmlr-v164-wilcox22a,
     title={LS3: Latent Space Safe Sets for Long-Horizon Visuomotor Control of Sparse Reward Iterative Tasks},
-    author={Wilcox*, Albert and Balakrishna*, Ashwin and Thananjeyan, Brijen and Gonzalez, Joseph E. and Goldberg, Ken},
-    booktitle={Conference on Robot Learning (CoRL)},
-    year={2021},
-    organization={PMLR}
+    author={Wilcox, Albert and Balakrishna, Ashwin and Thananjeyan, Brijen and Gonzalez, Joseph E. and Goldberg, Ken},
+    booktitle={Proceedings of the 5th Conference on Robot Learning},
+    pages={959--969},
+    year={2022},
+    editor={Faust, Aleksandra and Hsu, David and Neumann, Gerhard},
+    volume={164},
+    series={Proceedings of Machine Learning Research},
+    month={08--11 Nov},
+    publisher={PMLR},
+    url={https://proceedings.mlr.press/v164/wilcox22a.html}
 }</pre></details>
               <br>
               <p></p>
@@ -348,7 +390,7 @@
             </td>
             <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://openreview.net/forum?id=KKBfrCzCVOn">
-                <papertitle>ThriftyDAgger: Budget-Aware Novelty and Risk Gating for Interactive Imitation Learning</papertitle>
+                <h3>ThriftyDAgger: Budget-Aware Novelty and Risk Gating for Interactive Imitation Learning</h3>
               </a>
               <br>
               Ryan Hoque, Ashwin Balakrishna, Ellen Novoseller, Daniel S. Brown, <b>Albert Wilcox</b>, Ken Goldberg
@@ -357,12 +399,18 @@
               <br>
               <a href="https://openreview.net/forum?id=KKBfrCzCVOn">PDF</a> /
               <a href="https://sites.google.com/view/thrifty-dagger/home">Website</a> /
-              <details class="bibtex"><summary>Bibtex</summary><pre>@inproceedings{thrifty,
+              <details class="bibtex"><summary>Bibtex</summary><pre>@InProceedings{pmlr-v164-hoque22a,
     title={ThriftyDAgger: Budget-Aware Novelty and Risk Gating for Interactive Imitation Learning},
-    author={Hoque, Ryan and Balakrishna, Ashwin and Novoseller, Ellen and Brown, Daniel S. and Wilcox, Albert and Goldberg, Ken},
-    booktitle={Conference on Robot Learning (CoRL)},
-    year={2021},
-    organization={PMLR}
+    author={Hoque, Ryan and Balakrishna, Ashwin and Novoseller, Ellen and Wilcox, Albert and Brown, Daniel S. and Goldberg, Ken},
+    booktitle={Proceedings of the 5th Conference on Robot Learning},
+    pages={598--608},
+    year={2022},
+    editor={Faust, Aleksandra and Hsu, David and Neumann, Gerhard},
+    volume={164},
+    series={Proceedings of Machine Learning Research},
+    month={08--11 Nov},
+    publisher={PMLR},
+    url={https://proceedings.mlr.press/v164/hoque22a.html}
 }</pre></details>
               <br>
               <p></p>
@@ -376,7 +424,7 @@
             </td>
             <td style="padding:20px;width:75%;vertical-align:middle">
               <a href="https://arxiv.org/abs/2012.09156">
-                <papertitle>Learning Accurate Long-term Dynamics for Model-based Reinforcement Learning</papertitle>
+                <h3>Learning Accurate Long-term Dynamics for Model-based Reinforcement Learning</h3>
               </a>
               <br>
               Nathan O Lambert, <b>Albert Wilcox</b>, Howard Zhang, Kristofer SJ Pister, Roberto Calandra
@@ -384,12 +432,17 @@
               <em style="font-style:normal"><i>IEEE Conference on Decision and Control (CDC) 2021.</i></em>
               <br>
               <a href="https://arxiv.org/abs/2012.09156">PDF</a> /
-              <a href="https://www.natolambert.com/papers/2020-long-term-dynamics">Website</a> /
-              <details class="bibtex"><summary>Bibtex</summary><pre>@article{lambert2020learning,
+              <a href="https://doi.org/10.1109/cdc45484.2021.9683134">Proceedings</a> /
+              <details class="bibtex"><summary>Bibtex</summary><pre>@inproceedings{Lambert_2021,
     title={Learning Accurate Long-term Dynamics for Model-based Reinforcement Learning},
-    author={Lambert, Nathan O and Wilcox, Albert and Zhang, Howard and Pister, Kristofer SJ and Calandra, Roberto},
-    journal={arXiv preprint arXiv:2012.09156},
-    year={2020}
+    url={https://doi.org/10.1109/cdc45484.2021.9683134},
+    DOI={10.1109/cdc45484.2021.9683134},
+    booktitle={2021 60th IEEE Conference on Decision and Control (CDC)},
+    publisher={IEEE},
+    author={Lambert, Nathan and Wilcox, Albert and Zhang, Howard and Pister, Kristofer S. J. and Calandra, Roberto},
+    year={2021},
+    month=Dec,
+    pages={2880--2887}
 }</pre></details>
               <br>
               <p></p>
@@ -416,6 +469,83 @@
       </td>
     </tr>
   </table>
+  <dialog id="image-preview" aria-labelledby="image-preview-title">
+    <form method="dialog"><button class="preview-close" autofocus>Close</button></form>
+    <h2 id="image-preview-title"></h2>
+    <img id="image-preview-image" alt="">
+  </dialog>
+  <script>
+    var imagePreview = document.getElementById('image-preview');
+    var previewImage = document.getElementById('image-preview-image');
+    var previewTitle = document.getElementById('image-preview-title');
+    var previewTrigger;
+    document.querySelectorAll('td > img, td > a > img').forEach(function (image) {
+      var title = image.closest('td').nextElementSibling?.querySelector('h3');
+      if (!title) return;
+      var button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'paper-image-preview';
+      button.setAttribute('aria-label', 'Enlarge figure for ' + title.textContent);
+      button.setAttribute('aria-haspopup', 'dialog');
+      button.title = 'Enlarge figure';
+      var wrapper = image.parentElement.tagName === 'A' ? image.parentElement : image;
+      wrapper.replaceWith(button);
+      button.append(image);
+      button.addEventListener('click', function () {
+        previewTrigger = button;
+        previewImage.src = image.dataset.previewSrc || image.src;
+        previewImage.alt = image.dataset.previewSrc
+          ? 'Full teaser comparing navigation and spatial representations for Knowing Where to Go'
+          : image.alt;
+        previewTitle.textContent = title.textContent;
+        imagePreview.showModal();
+      });
+    });
+    imagePreview.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') {
+        event.preventDefault();
+        imagePreview.close();
+      }
+    });
+    imagePreview.addEventListener('click', function (event) {
+      if (event.target !== imagePreview) return;
+      var bounds = imagePreview.getBoundingClientRect();
+      if (event.clientX < bounds.left || event.clientX > bounds.right ||
+          event.clientY < bounds.top || event.clientY > bounds.bottom) {
+        imagePreview.close();
+      }
+    });
+    imagePreview.addEventListener('close', function () {
+      previewImage.removeAttribute('src');
+      previewTrigger?.focus({ preventScroll: true });
+    });
+    document.querySelectorAll('details.bibtex').forEach(function (details) {
+      var citation = details.querySelector('pre');
+      var button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'copy-bibtex';
+      button.textContent = 'Copy BibTeX';
+      button.setAttribute('aria-label', 'Copy BibTeX for ' + details.closest('td').querySelector('h3').textContent);
+      var status = document.createElement('span');
+      status.className = 'copy-status';
+      status.setAttribute('role', 'status');
+      button.addEventListener('click', async function () {
+        status.textContent = '';
+        try {
+          await navigator.clipboard.writeText(citation.textContent);
+          status.textContent = 'Copied';
+        } catch (error) {
+          var selection = window.getSelection();
+          var range = document.createRange();
+          range.selectNodeContents(citation);
+          selection.removeAllRanges();
+          selection.addRange(range);
+          status.textContent = 'Copy unavailable. Citation selected for manual copying.';
+        }
+      });
+      details.append(button, status);
+    });
+  </script>
 </body>
 
 </html>
